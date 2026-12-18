@@ -28,8 +28,9 @@ This project focuses on developing an interactive business dashboard to present 
 - Region-wise sales comparison
 - Interactive filters and slicers
 
-## Project Status
-Approved task – Implementation and documentation in progress.
+## Dashboard Preview
+![Power BI Dashboard](./YOUR_IMAGE_NAME.png)
+interactive development dashboard.png.
 
 ## Dataset Source
 Dataset provided by the internship organization.
